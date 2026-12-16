@@ -1,0 +1,13 @@
+# Windows build output
+windows/bin/
+windows/obj/
+windows/publish*/
+windows/*.user
+
+# macOS build output
+macos/build/
+
+# Local OS artifacts
+.DS_Store
+Thumbs.db
+*.pdb

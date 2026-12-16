@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Resources\OS-Switcher-Icon.ico</ApplicationIcon>
+    <AssemblyName>Macdows Switcher</AssemblyName>
+    <AssemblyTitle>Macdows Switcher</AssemblyTitle>
+    <Product>Macdows Switcher</Product>
+    <Version>0.3.0</Version>
+    <RootNamespace>OSSwitcher.Windows</RootNamespace>
+  </PropertyGroup>
+</Project>
